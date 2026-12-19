@@ -66,7 +66,7 @@ function App() {
       const formData = new FormData()
       formData.append('file', file)
 
-      const response = await fetch('http://localhost:5000/api/extract', {
+      const response = await fetch('https://invoiceguard-ai-lzm8.onrender.com/api/extract', {
         method: 'POST',
         body: formData
       })
